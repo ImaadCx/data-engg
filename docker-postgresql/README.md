@@ -1,6 +1,7 @@
 # Docker and Postgres
 ## Docker 
-![Docker Logo]https://www.docker.com/app/uploads/2023/08/logo-guide-scale-1.svg 
+![Docker Logo](https://img.shields.io/badge/docker-257bd6?style=for-the-badge&logo=docker&logoColor=white)
+
 Docker is a service which allows us to run apps and services on containers and manage these said containders.
 
 _Containers_ are basic blocks in which an app and its dependencies will be installed 
